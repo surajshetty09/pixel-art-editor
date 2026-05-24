@@ -1,0 +1,55 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-header {
+  background: #16162a;
+  padding: 10px 20px;
+  border-bottom: 2px solid #2a2a4a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #e94560;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.app-header .shortcuts-hint {
+  font-size: 0.7rem;
+  color: #556;
+  margin-left: auto;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 190px;
+  background: #16162a;
+  border-right: 2px solid #2a2a4a;
+  overflow-y: auto;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.canvas-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0e0e1c;
+  background-image: radial-gradient(ellipse at 30% 40%, #1a1a30 0%, #0e0e1c 70%);
+}

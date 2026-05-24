@@ -1,0 +1,137 @@
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.toolbar section h3 {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #556688;
+  margin-bottom: 8px;
+}
+
+.tool-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tool-btn {
+  width: 42px;
+  height: 42px;
+  background: #1e1e35;
+  border: 1.5px solid #2a2a4a;
+  border-radius: 8px;
+  color: #ccc;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-btn:hover:not(:disabled) {
+  background: #252545;
+  border-color: #e94560;
+  color: #fff;
+}
+
+.tool-btn.active {
+  background: #e94560;
+  border-color: #e94560;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(233, 69, 96, 0.4);
+}
+
+.tool-btn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.size-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.size-btn {
+  padding: 6px 4px;
+  font-size: 0.72rem;
+  font-family: monospace;
+  background: #1e1e35;
+  border: 1.5px solid #2a2a4a;
+  border-radius: 6px;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.size-btn:hover {
+  background: #252545;
+  border-color: #e94560;
+  color: #fff;
+}
+
+.size-btn.active {
+  background: #e94560;
+  border-color: #e94560;
+  color: #fff;
+}
+
+.action-btn {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.15s;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.action-btn:last-child {
+  margin-bottom: 0;
+}
+
+.grid-btn {
+  background: #1e1e35;
+  border-color: #2a2a4a;
+  color: #aaa;
+}
+
+.grid-btn:hover,
+.grid-btn.active {
+  background: #252545;
+  border-color: #6666cc;
+  color: #aaccff;
+}
+
+.clear-btn {
+  background: #1e1e35;
+  border-color: #2a2a4a;
+  color: #aaa;
+}
+
+.clear-btn:hover {
+  background: #2a1e1e;
+  border-color: #884444;
+  color: #ffaaaa;
+}
+
+.export-btn {
+  background: linear-gradient(135deg, #e94560, #c03050);
+  color: #fff;
+  border-color: transparent;
+}
+
+.export-btn:hover {
+  background: linear-gradient(135deg, #ff5577, #e94560);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(233, 69, 96, 0.45);
+}

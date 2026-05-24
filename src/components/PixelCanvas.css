@@ -1,0 +1,24 @@
+.pixel-canvas {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  grid-template-rows: repeat(var(--rows), 1fr);
+  width: min(68vw, 80vh);
+  height: min(68vw, 80vh);
+  border: 2px solid #e94560;
+  cursor: crosshair;
+  user-select: none;
+  box-shadow: 0 0 40px rgba(233, 69, 96, 0.25), 0 0 80px rgba(233, 69, 96, 0.1);
+  border-radius: 2px;
+}
+
+.pixel-cell {
+  transition: filter 0.05s;
+}
+
+.pixel-canvas.show-grid .pixel-cell {
+  outline: 0.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.pixel-cell:hover {
+  filter: brightness(0.8) saturate(1.5);
+}
